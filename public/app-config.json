@@ -1,6 +1,6 @@
 {
   "defaultWeeklyTarget": 35,
-  "defaultRttDays": 0,
+  "defaultRttDays": 15,
   "defaultView": "month",
   "schoolZone": "B",
   "showAlsaceLorraineHolidays": false,
@@ -10,8 +10,8 @@
   "contactEmail": "cgt.chbethune@gmail.com",
   "contactPhone": "03 21 64 43 03",
   "websiteUrl": "",
-  "facebookUrl": "",
-  "instagramUrl": "",
+  "facebookUrl": "https://www.facebook.com/cgtchbethune/",
+  "instagramUrl": "https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.instagram.com%2Fcgt_chbethune%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgFicmlkETBneTRhSUd6RFVvTDJLR0syc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH7OXGoxlGjdO14cV5w5Xfm5BI7ewFu2MdTsz3ZSt0o_qwY_2oaPr2L3500yR_aem_i2yBCVM6PIUW2VBo9NWz5g&h=AUDDyq6etwYAALBSzMinjgfG3k-cmMAKVl6_SkMppOzLy6K4F-NEGiNFalizVvJcp2RjNoEwAkytPj7uZBld3Z0hduM0ilpLoKyYZhRTH39nFdpk7ixw5TaK7Ib1qXTzU-bDwGMXv28iHNyOzNM3KQaM974",
   "tiktokUrl": "",
   "whatsappUrl": "",
   "youtubeUrl": "",
