@@ -145,7 +145,7 @@
     "bubble_deserts": true,
     "tool_guide_vote": false,
     "tool_sous_effectif": true,
-    "tool_instances": true,
+    "tool_instances": false,
     "page_chiffres": false,
     "tab_formations": true,
     "page_elections_pro": false,
