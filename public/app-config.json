@@ -144,7 +144,7 @@
     "page_contacts": true,
     "bubble_deserts": true,
     "tool_guide_vote": false,
-    "tool_sous_effectif": true,
+    "tool_sous_effectif": false,
     "tool_instances": false,
     "page_chiffres": false,
     "tab_formations": true,
