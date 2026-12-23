@@ -11,21 +11,134 @@
       "8h30 - 17h30"
     ]
   ],
-  "alerts": [],
-  "events": [],
+  "alerts": [
+    {
+      "title": "",
+      "text": ""
+    },
+    {
+      "title": "",
+      "text": ""
+    },
+    {
+      "title": "",
+      "text": ""
+    },
+    {
+      "title": "",
+      "text": ""
+    }
+  ],
+  "events": [
+    {
+      "date": "2026-12-23",
+      "time": "",
+      "title": "",
+      "place": ""
+    }
+  ],
   "newsCategories": [
     "Local",
     "Fédération",
     "Droits"
   ],
-  "news": [],
+  "news": [
+    {
+      "id": 9,
+      "cat": "Local",
+      "date": "2026-12-23",
+      "title": "",
+      "body": ""
+    },
+    {
+      "id": 8,
+      "cat": "Local",
+      "date": "2026-12-23",
+      "title": "",
+      "body": ""
+    },
+    {
+      "id": 7,
+      "cat": "Local",
+      "date": "2026-12-23",
+      "title": "",
+      "body": ""
+    },
+    {
+      "id": 6,
+      "cat": "Local",
+      "date": "2026-12-23",
+      "title": "",
+      "body": ""
+    },
+    {
+      "id": 5,
+      "cat": "Local",
+      "date": "2026-12-23",
+      "title": "",
+      "body": ""
+    },
+    {
+      "id": 4,
+      "cat": "Local",
+      "date": "2026-12-23",
+      "title": "",
+      "body": ""
+    },
+    {
+      "id": 3,
+      "cat": "Local",
+      "date": "2026-12-23",
+      "title": "",
+      "body": ""
+    },
+    {
+      "id": 2,
+      "cat": "Local",
+      "date": "2026-12-23",
+      "title": "",
+      "body": ""
+    },
+    {
+      "id": 1,
+      "cat": "Local",
+      "date": "2026-12-23",
+      "title": "",
+      "body": ""
+    }
+  ],
   "docCategories": [
     "Tracts",
     "Guides",
     "Droits",
     "Autres"
   ],
-  "docs": [],
+  "docs": [
+    {
+      "title": "",
+      "cat": "Tracts",
+      "type": "PDF",
+      "url": ""
+    },
+    {
+      "title": "",
+      "cat": "Tracts",
+      "type": "PDF",
+      "url": ""
+    },
+    {
+      "title": "",
+      "cat": "Tracts",
+      "type": "PDF",
+      "url": ""
+    },
+    {
+      "title": "",
+      "cat": "Tracts",
+      "type": "PDF",
+      "url": ""
+    }
+  ],
   "ui": {
     "appSubtitle": "Infos syndicales & Planning+",
     "navHome": "Accueil",
