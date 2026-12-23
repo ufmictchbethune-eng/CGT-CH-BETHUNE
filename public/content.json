@@ -14,7 +14,11 @@
   "alerts": [
     {
       "title": "Nouvelle Application",
-      "text": "\nBonjour à tous !\nJe vous partage ce que j’ai préparé pour les syndiqués. Prenez le temps de découvrir l’outil et n’hésitez pas à me faire vos retours !\n- Première étape : rendez-vous dans « Planning » pour renseigner votre profil.\n- Deuxième étape : cliquez sur l’icône « Réglages », tout en haut à droite, pour finaliser votre profil.\nBonne découverte et bonne navigation à tous ! 😊\n"
+      "text": "Bonjour à tous !\nJe vous partage ce que j’ai préparé pour les syndiqués. Prenez le temps de découvrir l’outil et n’hésitez pas à me faire vos retours !\n- Première étape : rendez-vous dans « Planning » pour renseigner votre profil.\n- Deuxième étape : cliquez sur l’icône « Réglages », tout en haut à droite, pour finaliser votre profil.\n\n\nBonne découverte et bonne navigation à tous ! 😊\n"
+    },
+    {
+      "title": "Application",
+      "text": "\nPetit point sur l'application !\nIl reste encore quelques bugs et ajustements à effectuer pour finaliser sa personnalisation.\nSi vous voyez encore « CHU » sur certaines pages, c'est une erreur liée à la fusion de plusieurs applications, dont celle du CHU de Toulouse.\nNous rencontrons également quelques problèmes pour mettre à jour les actualités et les documents, mais cela devrait être réglé d'ici peu.\nMerci pour votre patience !\n"
     }
   ],
   "events": [
